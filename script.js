@@ -11,6 +11,7 @@ async function checkWeather(city){
     if(response.status == 404){
         document.querySelector(".error").style.display = "block"
         document.querySelector(".weather").style.display = "none"
+        document.querySelector(".heading").style.display = "block"
     }else{
          let data = await response.json()
 
@@ -39,6 +40,7 @@ async function checkWeather(city){
 
     document.querySelector(".weather").style.display = "block"
     document.querySelector(".error").style.display = "none"
+     document.querySelector(".heading").style.display = "none"
     }  
 }
 
